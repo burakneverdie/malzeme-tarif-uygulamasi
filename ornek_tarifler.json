@@ -1,0 +1,141 @@
+{
+    "fırında tavuk": {
+        "kategori": "akşam yemeği",
+        "malzemeler": [
+            "tavuk",
+            "patates",
+            "biber",
+            "zeytinyağı",
+            "baharatlar"
+        ],
+        "tarif": "Tavuk ve sebzeleri doğrayın, baharatlayın, fırında pişirin.",
+        "video": "https://youtube.com/watch?v=tarif99"
+    },
+    "krep": {
+        "kategori": "kahvaltı",
+        "malzemeler": [
+            "un",
+            "süt",
+            "yumurta",
+            "tuz"
+        ],
+        "tarif": "Tüm malzemeleri karıştırın, tavada ince katmanlar halinde pişirin.",
+        "video": "https://youtube.com/watch?v=tarif94"
+    },
+    "mercimek çorbası": {
+        "kategori": "öğle yemeği",
+        "malzemeler": [
+            "kırmızı mercimek",
+            "soğan",
+            "havuç",
+            "tuz",
+            "su"
+        ],
+        "tarif": "Soğan ve havucu kavurup mercimek ve suyu ekleyin, kaynatıp blendırdan geçirin.",
+        "video": "https://youtube.com/watch?v=tarif81"
+    },
+    "sütlaç": {
+        "kategori": "tatlı",
+        "malzemeler": [
+            "pirinç",
+            "süt",
+            "şeker",
+            "nişasta"
+        ],
+        "tarif": "Pirinç haşlanır, süt ve şekerle pişirilir, kıvam alana kadar kaynatılır.",
+        "video": "https://youtube.com/watch?v=tarif95"
+    },
+    "omlet": {
+        "kategori": "kahvaltı",
+        "malzemeler": [
+            "yumurta",
+            "peynir",
+            "tereyağı",
+            "tuz"
+        ],
+        "tarif": "Yumurtaları çırpın, tereyağında pişirin, peynir ekleyip kapatın.",
+        "video": "https://youtube.com/watch?v=tarif65"
+    },
+    "revani": {
+        "kategori": "tatlı",
+        "malzemeler": [
+            "yumurta",
+            "yoğurt",
+            "irmik",
+            "un",
+            "şeker"
+        ],
+        "tarif": "Malzemeleri karıştırıp fırında pişirin, üzerine şerbet dökün.",
+        "video": "https://youtube.com/watch?v=tarif97"
+    },
+    "sebzeli bulgur pilavı": {
+        "kategori": "öğle yemeği",
+        "malzemeler": [
+            "bulgur",
+            "biber",
+            "domates",
+            "soğan",
+            "zeytinyağı"
+        ],
+        "tarif": "Soğanı kavurun, sebzeleri ekleyin, bulgur ve su ilave edip pişirin.",
+        "video": "https://youtube.com/watch?v=tarif98"
+    },
+    "makarna": {
+        "kategori": "akşam yemeği",
+        "malzemeler": [
+            "makarna",
+            "su",
+            "tuz",
+            "tereyağı"
+        ],
+        "tarif": "Makarnayı haşlayın, süzün ve tereyağında çevirin.",
+        "video": "https://youtube.com/watch?v=tarif100"
+    },
+    "menemen": {
+        "kategori": "kahvaltı",
+        "malzemeler": [
+            "yumurta",
+            "domates",
+            "biber",
+            "zeytinyağı",
+            "tuz"
+        ],
+        "tarif": "Biberleri zeytinyağında kavurun, domates ekleyin, pişince yumurtayı kırıp karıştırın.",
+        "video": "https://youtube.com/watch?v=tarif89"
+    },
+    "nohut yemeği": {
+        "kategori": "öğle yemeği",
+        "malzemeler": [
+            "nohut",
+            "salça",
+            "soğan",
+            "sıvı yağ",
+            "tuz"
+        ],
+        "tarif": "Haşlanmış nohutu kavrulmuş salçalı soğana ekleyin, biraz daha suyla pişirin.",
+        "video": "https://youtube.com/watch?v=tarif82"
+    },
+    "karnıyarık": {
+        "kategori": "akşam yemeği",
+        "malzemeler": [
+            "patlıcan",
+            "kıyma",
+            "soğan",
+            "domates",
+            "salça"
+        ],
+        "tarif": "Patlıcanları kızartın, iç harcı pişirip doldurun, fırında pişirin.",
+        "video": "https://youtube.com/watch?v=tarif91"
+    },
+    "i̇rmik helvası": {
+        "kategori": "tatlı",
+        "malzemeler": [
+            "irmik",
+            "tereyağı",
+            "şeker",
+            "su"
+        ],
+        "tarif": "İrmiği tereyağında kavurun, şerbeti ekleyin, suyunu çekene kadar pişirin.",
+        "video": "https://youtube.com/watch?v=tarif83"
+    }
+}
